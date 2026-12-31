@@ -4,7 +4,7 @@ These files are generated from:
 
 - https://github.com/felixonmars/dnsmasq-china-list
 
-Generated at (UTC): 2026-12-30 09:14:26
+Generated at (UTC): 2026-12-31 09:18:37
 
 ## Access links
 
